@@ -1,0 +1,276 @@
+<!-- 内置国内目的地词表 v1（2026-11-30）。列：省·地名·类型·别名·备注
+     类型：省 / 市 / 县 / 片区
+     组成：34 个省级 + 国家历史文化名城 + 5A/世界遗产所在县市 + 少量编辑补充。
+     ⚠️ 这是候选词表，不是权威名录：某地是不是名城/5A，用之前按 references/sources.md 查官方确认。
+     用途：L2 国内"省 → 市/县"的求全底座。气候/门票/预约一律现查官方。 -->
+北京市	北京市	省		直辖市
+北京市	北京	市	Beijing;京城	首都
+天津市	天津市	省		直辖市
+天津市	天津	市	Tianjin	直辖市
+河北省	河北省	省	Hebei	
+河北省	承德	市	Chengde	名城;避暑山庄
+河北省	保定	市	Baoding	名城
+河北省	正定	县	Zhengding	名城
+河北省	邯郸	市	Handan	名城
+河北省	山海关	片区	Shanhaiguan	名城;长城
+河北省	蔚县	县	Yuxian	名城
+河北省	赵县	县	Zhaoxian	名城;赵州桥
+河北省	秦皇岛	市	Qinhuangdao	海滨
+山西省	山西省	省	Shanxi	
+山西省	太原	市	Taiyuan	名城
+山西省	大同	市	Datong	名城;云冈石窟
+山西省	平遥	县	Pingyao	名城;世遗
+山西省	祁县	县	Qixian	名城;乔家大院
+山西省	代县	县	Daixian	名城;雁门关
+山西省	新绛	县	Xinjiang	名城
+山西省	五台山	片区	Wutaishan	世遗
+山西省	壶关	县	Huguan	太行山大峡谷
+内蒙古自治区	内蒙古自治区	省	Inner Mongolia	
+内蒙古自治区	呼和浩特	市	Hohhot	名城
+内蒙古自治区	呼伦贝尔	市	Hulunbuir	草原
+内蒙古自治区	阿尔山	市	Arxan	林区;温泉
+内蒙古自治区	额济纳	县	Ejina	胡杨林
+内蒙古自治区	锡林浩特	市	Xilinhot	草原
+内蒙古自治区	乌兰布统	片区	Ulan Butong	草原
+辽宁省	辽宁省	省	Liaoning	
+辽宁省	沈阳	市	Shenyang	名城;故宫
+辽宁省	大连	市	Dalian	海滨
+辽宁省	丹东	市	Dandong	边境
+辽宁省	兴城	市	Xingcheng	名城;海滨
+吉林省	吉林省	省	Jilin	
+吉林省	吉林	市	Jilin City	名城;雾凇
+吉林省	集安	市	Ji'an	名城;世遗
+吉林省	长白山	片区	Changbaishan	火山湖
+吉林省	延吉	市	Yanji	朝鲜族
+黑龙江省	黑龙江省	省	Heilongjiang	
+黑龙江省	哈尔滨	市	Harbin	名城;冰雪
+黑龙江省	齐齐哈尔	市	Qiqihar	名城;丹顶鹤
+黑龙江省	漠河	市	Mohe	北极村
+黑龙江省	海林	市	Hailin	雪乡
+黑龙江省	五大连池	市	Wudalianchi	火山
+上海市	上海市	省	Shanghai	
+上海市	上海	市	Shanghai	直辖市
+江苏省	江苏省	省	Jiangsu	
+江苏省	南京	市	Nanjing	名城
+江苏省	苏州	市	Suzhou	名城;园林
+江苏省	扬州	市	Yangzhou	名城
+江苏省	镇江	市	Zhenjiang	名城
+江苏省	常熟	市	Changshu	名城
+江苏省	徐州	市	Xuzhou	名城
+江苏省	淮安	市	Huai'an	名城
+江苏省	无锡	市	Wuxi	名城
+江苏省	南通	市	Nantong	名城
+江苏省	泰州	市	Taizhou	名城
+江苏省	常州	市	Changzhou	名城
+江苏省	高邮	市	Gaoyou	名城
+浙江省	浙江省	省	Zhejiang	
+浙江省	杭州	市	Hangzhou	名城;西湖
+浙江省	绍兴	市	Shaoxing	名城
+浙江省	宁波	市	Ningbo	名城
+浙江省	衢州	市	Quzhou	名城
+浙江省	临海	市	Linhai	名城
+浙江省	金华	市	Jinhua	名城
+浙江省	嘉兴	市	Jiaxing	名城
+浙江省	湖州	市	Huzhou	名城
+浙江省	温州	市	Wenzhou	名城
+浙江省	龙泉	市	Longquan	名城;青瓷
+浙江省	舟山	市	Zhoushan	海岛
+浙江省	普陀山	片区	Putuoshan	观音道场
+浙江省	乌镇	片区	Wuzhen	水乡
+浙江省	西塘	片区	Xitang	水乡
+浙江省	莫干山	片区	Moganshan	避暑
+安徽省	安徽省	省	Anhui	
+安徽省	亳州	市	Bozhou	名城
+安徽省	歙县	县	Shexian	名城;徽州
+安徽省	寿县	县	Shouxian	名城
+安徽省	绩溪	县	Jixi	名城
+安徽省	黟县	县	Yixian	名城;宏村西递
+安徽省	安庆	市	Anqing	名城
+安徽省	凤阳	县	Fengyang	名城;明中都
+安徽省	桐城	市	Tongcheng	名城
+安徽省	黄山	市	Huangshan	世遗
+安徽省	宏村	片区	Hongcun	世遗
+福建省	福建省	省	Fujian	
+福建省	福州	市	Fuzhou	名城
+福建省	泉州	市	Quanzhou	名城;世遗
+福建省	漳州	市	Zhangzhou	名城
+福建省	长汀	县	Changting	名城
+福建省	厦门	市	Xiamen	海岛;鼓浪屿
+福建省	武夷山	市	Wuyishan	世遗
+福建省	霞浦	县	Xiapu	滩涂摄影
+福建省	平潭	县	Pingtan	海岛
+福建省	南靖	县	Nanjing County	土楼
+福建省	永定	县	Yongding	土楼
+江西省	江西省	省	Jiangxi	
+江西省	南昌	市	Nanchang	名城
+江西省	景德镇	市	Jingdezhen	名城;瓷都
+江西省	赣州	市	Ganzhou	名城
+江西省	瑞金	市	Ruijin	名城;红色
+江西省	抚州	市	Fuzhou	名城
+江西省	婺源	县	Wuyuan	油菜花;徽派
+江西省	庐山	片区	Lushan	世遗
+江西省	三清山	片区	Sanqingshan	世遗
+江西省	井冈山	片区	Jinggangshan	红色
+山东省	山东省	省	Shandong	
+山东省	济南	市	Jinan	名城;泉城
+山东省	青岛	市	Qingdao	名城;海滨
+山东省	曲阜	市	Qufu	名城;三孔
+山东省	聊城	市	Liaocheng	名城
+山东省	邹城	市	Zoucheng	名城;孟子
+山东省	淄博	市	Zibo	名城;临淄
+山东省	泰安	市	Tai'an	名城;泰山
+山东省	蓬莱	市	Penglai	名城;阁
+山东省	烟台	市	Yantai	海滨
+山东省	青州	市	Qingzhou	名城
+山东省	威海	市	Weihai	海滨
+河南省	河南省	省	Henan	
+河南省	郑州	市	Zhengzhou	名城
+河南省	洛阳	市	Luoyang	名城;龙门
+河南省	开封	市	Kaifeng	名城
+河南省	商丘	市	Shangqiu	名城
+河南省	安阳	市	Anyang	名城;殷墟
+河南省	南阳	市	Nanyang	名城
+河南省	浚县	县	Xunxian	名城
+河南省	濮阳	市	Puyang	名城
+河南省	汤阴	县	Tangyin	名城
+河南省	卫辉	市	Weihui	名城
+河南省	登封	市	Dengfeng	少林寺;世遗
+河南省	焦作	市	Jiaozuo	云台山
+湖北省	湖北省	省	Hubei	
+湖北省	武汉	市	Wuhan	名城
+湖北省	荆州	市	Jingzhou	名城
+湖北省	襄阳	市	Xiangyang	名城
+湖北省	随州	市	Suizhou	名城
+湖北省	钟祥	市	Zhongxiang	名城
+湖北省	恩施	市	Enshi	峡谷
+湖北省	神农架	片区	Shennongjia	世遗
+湖北省	丹江口	市	Danjiangkou	武当山
+湖南省	湖南省	省	Hunan	
+湖南省	长沙	市	Changsha	名城
+湖南省	岳阳	市	Yueyang	名城;岳阳楼
+湖南省	凤凰	县	Fenghuang	名城
+湖南省	永州	市	Yongzhou	名城
+湖南省	张家界	市	Zhangjiajie	世遗
+湖南省	衡山	片区	Hengshan	五岳
+湖南省	韶山	市	Shaoshan	红色
+广东省	广东省	省	Guangdong	
+广东省	广州	市	Guangzhou	名城
+广东省	潮州	市	Chaozhou	名城
+广东省	肇庆	市	Zhaoqing	名城
+广东省	佛山	市	Foshan	名城;武术
+广东省	梅州	市	Meizhou	名城;客家
+广东省	雷州	市	Leizhou	名城
+广东省	中山	市	Zhongshan	名城
+广东省	惠州	市	Huizhou	海滨
+广东省	开平	市	Kaiping	碉楼;世遗
+广东省	仁化	县	Renhua	丹霞山
+广东省	深圳	市	Shenzhen	大鹏半岛
+广西壮族自治区	广西壮族自治区	省	Guangxi	
+广西壮族自治区	桂林	市	Guilin	名城;山水
+广西壮族自治区	柳州	市	Liuzhou	名城
+广西壮族自治区	北海	市	Beihai	海滨
+广西壮族自治区	阳朔	县	Yangshuo	山水
+广西壮族自治区	龙胜	县	Longsheng	龙脊梯田
+广西壮族自治区	涠洲岛	片区	Weizhou Island	火山岛
+广西壮族自治区	大新	县	Daxin	德天瀑布
+海南省	海南省	省	Hainan	
+海南省	海口	市	Haikou	名城
+海南省	三亚	市	Sanya	海滨
+海南省	陵水	县	Lingshui	海岛;潜水
+海南省	万宁	市	Wanning	冲浪
+海南省	琼海	市	Qionghai	博鳌
+海南省	五指山	市	Wuzhishan	雨林
+重庆市	重庆市	省	Chongqing	
+重庆市	重庆	市	Chongqing	直辖市
+重庆市	武隆	区	Wulong	喀斯特;世遗
+重庆市	大足	区	Dazu	石刻;世遗
+四川省	四川省	省	Sichuan	
+四川省	成都	市	Chengdu	名城
+四川省	自贡	市	Zigong	名城;恐龙
+四川省	宜宾	市	Yibin	名城
+四川省	阆中	市	Langzhong	名城
+四川省	乐山	市	Leshan	名城;大佛
+四川省	都江堰	市	Dujiangyan	名城;世遗
+四川省	泸州	市	Luzhou	名城
+四川省	会理	县	Huili	名城
+四川省	峨眉山	片区	Emeishan	世遗
+四川省	稻城	县	Daocheng	亚丁
+四川省	九寨沟	片区	Jiuzhaigou	世遗
+四川省	小金	县	Xiaojin	四姑娘山
+四川省	色达	县	Seda	佛学院
+贵州省	贵州省	省	Guizhou	
+贵州省	贵阳	市	Guiyang	省会
+贵州省	遵义	市	Zunyi	名城
+贵州省	镇远	县	Zhenyuan	名城
+贵州省	荔波	县	Libo	世遗
+贵州省	雷山	县	Leishan	西江千户苗寨
+贵州省	镇宁	县	Zhenning	黄果树
+云南省	云南省	省	Yunnan	
+云南省	昆明	市	Kunming	名城
+云南省	大理	市	Dali	名城
+云南省	丽江	市	Lijiang	名城;世遗
+云南省	建水	县	Jianshui	名城
+云南省	巍山	县	Weishan	名城
+云南省	会泽	县	Huize	名城
+云南省	通海	县	Tonghai	名城
+云南省	腾冲	市	Tengchong	温泉;火山
+云南省	香格里拉	市	Shangri-La	高原
+云南省	景洪	市	Jinghong	西双版纳
+云南省	宁蒗	县	Ninglang	泸沽湖
+云南省	元阳	县	Yuanyang	梯田
+云南省	德钦	县	Deqin	梅里雪山
+云南省	丘北	县	Qiubei	普者黑
+西藏自治区	西藏自治区	省	Tibet	
+西藏自治区	拉萨	市	Lhasa	名城
+西藏自治区	日喀则	市	Shigatse	名城
+西藏自治区	江孜	县	Gyantse	名城
+西藏自治区	林芝	市	Nyingchi	桃花
+西藏自治区	阿里	地区	Ngari	神山圣湖
+西藏自治区	当雄	县	Damxung	纳木错
+陕西省	陕西省	省	Shaanxi	
+陕西省	西安	市	Xi'an	名城
+陕西省	延安	市	Yan'an	名城;红色
+陕西省	韩城	市	Hancheng	名城
+陕西省	榆林	市	Yulin	名城
+陕西省	咸阳	市	Xianyang	名城
+陕西省	汉中	市	Hanzhong	名城
+陕西省	华阴	市	Huayin	华山
+甘肃省	甘肃省	省	Gansu	
+甘肃省	兰州	市	Lanzhou	省会
+甘肃省	天水	市	Tianshui	名城;麦积山
+甘肃省	武威	市	Wuwei	名城
+甘肃省	张掖	市	Zhangye	名城;丹霞
+甘肃省	敦煌	市	Dunhuang	名城;莫高窟
+甘肃省	嘉峪关	市	Jiayuguan	关城
+甘肃省	合作	市	Hezuo	甘南
+青海省	青海省	省	Qinghai	
+青海省	西宁	市	Xining	省会
+青海省	同仁	市	Tongren	名城;热贡
+青海省	共和	县	Gonghe	青海湖
+青海省	乌兰	县	Wulan	茶卡盐湖
+青海省	玉树	市	Yushu	高原
+宁夏回族自治区	宁夏回族自治区	省	Ningxia	
+宁夏回族自治区	银川	市	Yinchuan	名城;西夏
+宁夏回族自治区	中卫	市	Zhongwei	沙坡头
+宁夏回族自治区	固原	市	Guyuan	六盘山
+新疆维吾尔自治区	新疆维吾尔自治区	省	Xinjiang	
+新疆维吾尔自治区	乌鲁木齐	市	Urumqi	省会
+新疆维吾尔自治区	喀什	市	Kashgar	名城
+新疆维吾尔自治区	吐鲁番	市	Turpan	名城
+新疆维吾尔自治区	特克斯	县	Tekes	八卦城;名城
+新疆维吾尔自治区	库车	市	Kuqa	名城
+新疆维吾尔自治区	伊宁	市	Yining	名城;伊犁
+新疆维吾尔自治区	布尔津	县	Burqin	喀纳斯
+新疆维吾尔自治区	塔什库尔干	县	Tashkurgan	帕米尔
+新疆维吾尔自治区	阿勒泰	市	Altay	雪乡
+香港特别行政区	香港特别行政区	省	Hong Kong	
+香港特别行政区	香港	市	Hong Kong	特别行政区
+澳门特别行政区	澳门特别行政区	省	Macau	
+澳门特别行政区	澳门	市	Macau	特别行政区
+台湾省	台湾省	省	Taiwan	
+台湾省	台北	市	Taipei	
+台湾省	台南	市	Tainan	
+台湾省	花莲	县	Hualien	
+台湾省	台东	县	Taitung	
+台湾省	垦丁	片区	Kenting	
+台湾省	高雄	市	Kaohsiung	

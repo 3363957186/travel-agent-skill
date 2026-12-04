@@ -1,0 +1,252 @@
+<!-- 国家与地区名录（UN M49）。生成：scripts/build_data.py world，2026-11-30 读取。
+     来源：联合国统计司 Standard country or area codes (M49)｜https://unstats.un.org/unsd/methodology/m49/overview/｜2026-11-30 读取
+     列：大洲·中文名·英文名·别名（ISO2;ISO3）·M49 代码
+     大洲按 M49 大区划分；美洲拆成 North America（含中美、加勒比）与 South America。
+     这是候选词表，不含任何判断。签证/气候/航线一律按 references/sources.md 查官方。 -->
+Africa	阿尔及利亚	Algeria	DZ;DZA	012
+Africa	安哥拉	Angola	AO;AGO	024
+Africa	博茨瓦纳	Botswana	BW;BWA	072
+Africa	英属印度洋领土	British Indian Ocean Territory	IO;IOT	086
+Africa	布隆迪	Burundi	BI;BDI	108
+Africa	喀麦隆	Cameroon	CM;CMR	120
+Africa	佛得角	Cabo Verde	CV;CPV	132
+Africa	中非共和国	Central African Republic	CF;CAF	140
+Africa	乍得	Chad	TD;TCD	148
+Africa	科摩罗	Comoros	KM;COM	174
+Africa	马约特	Mayotte	YT;MYT	175
+Africa	刚果	Congo	CG;COG	178
+Africa	刚果民主共和国	Democratic Republic of the Congo	CD;COD	180
+Africa	贝宁	Benin	BJ;BEN	204
+Africa	赤道几内亚	Equatorial Guinea	GQ;GNQ	226
+Africa	埃塞俄比亚	Ethiopia	ET;ETH	231
+Africa	厄立特里亚	Eritrea	ER;ERI	232
+Africa	法属南方领地	French Southern Territories	TF;ATF	260
+Africa	吉布提	Djibouti	DJ;DJI	262
+Africa	加蓬	Gabon	GA;GAB	266
+Africa	冈比亚	Gambia	GM;GMB	270
+Africa	加纳	Ghana	GH;GHA	288
+Africa	几内亚	Guinea	GN;GIN	324
+Africa	科特迪瓦	Côte d’Ivoire	CI;CIV	384
+Africa	肯尼亚	Kenya	KE;KEN	404
+Africa	莱索托	Lesotho	LS;LSO	426
+Africa	利比里亚	Liberia	LR;LBR	430
+Africa	利比亚	Libya	LY;LBY	434
+Africa	马达加斯加	Madagascar	MG;MDG	450
+Africa	马拉维	Malawi	MW;MWI	454
+Africa	马里	Mali	ML;MLI	466
+Africa	毛里塔尼亚	Mauritania	MR;MRT	478
+Africa	毛里求斯	Mauritius	MU;MUS	480
+Africa	摩洛哥	Morocco	MA;MAR	504
+Africa	莫桑比克	Mozambique	MZ;MOZ	508
+Africa	纳米比亚	Namibia	NA;NAM	516
+Africa	尼日尔	Niger	NE;NER	562
+Africa	尼日利亚	Nigeria	NG;NGA	566
+Africa	几内亚比绍	Guinea-Bissau	GW;GNB	624
+Africa	留尼汪	Réunion	RE;REU	638
+Africa	卢旺达	Rwanda	RW;RWA	646
+Africa	圣赫勒拿	Saint Helena	SH;SHN	654
+Africa	圣多美和普林西比	Sao Tome and Principe	ST;STP	678
+Africa	塞内加尔	Senegal	SN;SEN	686
+Africa	塞舌尔	Seychelles	SC;SYC	690
+Africa	塞拉利昂	Sierra Leone	SL;SLE	694
+Africa	索马里	Somalia	SO;SOM	706
+Africa	南非	South Africa	ZA;ZAF	710
+Africa	津巴布韦	Zimbabwe	ZW;ZWE	716
+Africa	南苏丹	South Sudan	SS;SSD	728
+Africa	苏丹	Sudan	SD;SDN	729
+Africa	西撒哈拉	Western Sahara	EH;ESH	732
+Africa	斯威士兰	Eswatini	SZ;SWZ	748
+Africa	多哥	Togo	TG;TGO	768
+Africa	突尼斯	Tunisia	TN;TUN	788
+Africa	乌干达	Uganda	UG;UGA	800
+Africa	埃及	Egypt	EG;EGY	818
+Africa	坦桑尼亚联合共和国	United Republic of Tanzania	TZ;TZA	834
+Africa	布基纳法索	Burkina Faso	BF;BFA	854
+Africa	赞比亚	Zambia	ZM;ZMB	894
+Asia	阿富汗	Afghanistan	AF;AFG	004
+Asia	阿塞拜疆	Azerbaijan	AZ;AZE	031
+Asia	巴林	Bahrain	BH;BHR	048
+Asia	孟加拉国	Bangladesh	BD;BGD	050
+Asia	亚美尼亚	Armenia	AM;ARM	051
+Asia	不丹	Bhutan	BT;BTN	064
+Asia	文莱达鲁萨兰国	Brunei Darussalam	BN;BRN	096
+Asia	缅甸	Myanmar	MM;MMR	104
+Asia	柬埔寨	Cambodia	KH;KHM	116
+Asia	斯里兰卡	Sri Lanka	LK;LKA	144
+Asia	中国	China	CN;CHN	156
+Asia	塞浦路斯	Cyprus	CY;CYP	196
+Asia	格鲁吉亚	Georgia	GE;GEO	268
+Asia	巴勒斯坦国	State of Palestine	PS;PSE	275
+Asia	中国香港特别行政区	China, Hong Kong Special Administrative Region	HK;HKG	344
+Asia	印度	India	IN;IND	356
+Asia	印度尼西亚	Indonesia	ID;IDN	360
+Asia	伊朗伊斯兰共和国	Iran (Islamic Republic of)	IR;IRN	364
+Asia	伊拉克	Iraq	IQ;IRQ	368
+Asia	以色列	Israel	IL;ISR	376
+Asia	日本	Japan	JP;JPN	392
+Asia	哈萨克斯坦	Kazakhstan	KZ;KAZ	398
+Asia	约旦	Jordan	JO;JOR	400
+Asia	朝鲜民主主义人民共和国	Democratic People's Republic of Korea	KP;PRK	408
+Asia	大韩民国	Republic of Korea	KR;KOR	410
+Asia	科威特	Kuwait	KW;KWT	414
+Asia	吉尔吉斯斯坦	Kyrgyzstan	KG;KGZ	417
+Asia	老挝人民民主共和国	Lao People's Democratic Republic	LA;LAO	418
+Asia	黎巴嫩	Lebanon	LB;LBN	422
+Asia	中国澳门特别行政区	China, Macao Special Administrative Region	MO;MAC	446
+Asia	马来西亚	Malaysia	MY;MYS	458
+Asia	马尔代夫	Maldives	MV;MDV	462
+Asia	蒙古	Mongolia	MN;MNG	496
+Asia	阿曼	Oman	OM;OMN	512
+Asia	尼泊尔	Nepal	NP;NPL	524
+Asia	巴基斯坦	Pakistan	PK;PAK	586
+Asia	菲律宾	Philippines	PH;PHL	608
+Asia	东帝汶	Timor-Leste	TL;TLS	626
+Asia	卡塔尔	Qatar	QA;QAT	634
+Asia	沙特阿拉伯	Saudi Arabia	SA;SAU	682
+Asia	新加坡	Singapore	SG;SGP	702
+Asia	越南	Viet Nam	VN;VNM	704
+Asia	阿拉伯叙利亚共和国	Syrian Arab Republic	SY;SYR	760
+Asia	塔吉克斯坦	Tajikistan	TJ;TJK	762
+Asia	泰国	Thailand	TH;THA	764
+Asia	阿拉伯联合酋长国	United Arab Emirates	AE;ARE	784
+Asia	土耳其	Türkiye	TR;TUR	792
+Asia	土库曼斯坦	Turkmenistan	TM;TKM	795
+Asia	乌兹别克斯坦	Uzbekistan	UZ;UZB	860
+Asia	也门	Yemen	YE;YEM	887
+Europe	阿尔巴尼亚	Albania	AL;ALB	008
+Europe	安道尔	Andorra	AD;AND	020
+Europe	奥地利	Austria	AT;AUT	040
+Europe	比利时	Belgium	BE;BEL	056
+Europe	波斯尼亚和黑塞哥维那	Bosnia and Herzegovina	BA;BIH	070
+Europe	保加利亚	Bulgaria	BG;BGR	100
+Europe	白俄罗斯	Belarus	BY;BLR	112
+Europe	克罗地亚	Croatia	HR;HRV	191
+Europe	捷克	Czechia	CZ;CZE	203
+Europe	丹麦	Denmark	DK;DNK	208
+Europe	爱沙尼亚	Estonia	EE;EST	233
+Europe	法罗群岛	Faroe Islands	FO;FRO	234
+Europe	芬兰	Finland	FI;FIN	246
+Europe	奥兰群岛	Åland Islands	AX;ALA	248
+Europe	法国	France	FR;FRA	250
+Europe	德国	Germany	DE;DEU	276
+Europe	直布罗陀	Gibraltar	GI;GIB	292
+Europe	希腊	Greece	GR;GRC	300
+Europe	教廷	Holy See	VA;VAT	336
+Europe	匈牙利	Hungary	HU;HUN	348
+Europe	冰岛	Iceland	IS;ISL	352
+Europe	爱尔兰	Ireland	IE;IRL	372
+Europe	意大利	Italy	IT;ITA	380
+Europe	拉脱维亚	Latvia	LV;LVA	428
+Europe	列支敦士登	Liechtenstein	LI;LIE	438
+Europe	立陶宛	Lithuania	LT;LTU	440
+Europe	卢森堡	Luxembourg	LU;LUX	442
+Europe	马耳他	Malta	MT;MLT	470
+Europe	摩纳哥	Monaco	MC;MCO	492
+Europe	摩尔多瓦共和国	Republic of Moldova	MD;MDA	498
+Europe	黑山	Montenegro	ME;MNE	499
+Europe	荷兰王国	Netherlands (Kingdom of the)	NL;NLD	528
+Europe	挪威	Norway	NO;NOR	578
+Europe	波兰	Poland	PL;POL	616
+Europe	葡萄牙	Portugal	PT;PRT	620
+Europe	罗马尼亚	Romania	RO;ROU	642
+Europe	俄罗斯联邦	Russian Federation	RU;RUS	643
+Europe	圣马力诺	San Marino	SM;SMR	674
+Europe	塞尔维亚	Serbia	RS;SRB	688
+Europe	斯洛伐克	Slovakia	SK;SVK	703
+Europe	斯洛文尼亚	Slovenia	SI;SVN	705
+Europe	西班牙	Spain	ES;ESP	724
+Europe	斯瓦尔巴群岛和扬马延岛	Svalbard and Jan Mayen Islands	SJ;SJM	744
+Europe	瑞典	Sweden	SE;SWE	752
+Europe	瑞士	Switzerland	CH;CHE	756
+Europe	乌克兰	Ukraine	UA;UKR	804
+Europe	北马其顿	North Macedonia	MK;MKD	807
+Europe	大不列颠及北爱尔兰联合王国	United Kingdom of Great Britain and Northern Ireland	GB;GBR	826
+Europe	格恩西	Guernsey	GG;GGY	831
+Europe	泽西	Jersey	JE;JEY	832
+Europe	马恩岛	Isle of Man	IM;IMN	833
+North America	安提瓜和巴布达	Antigua and Barbuda	AG;ATG	028
+North America	巴哈马	Bahamas	BS;BHS	044
+North America	巴巴多斯	Barbados	BB;BRB	052
+North America	百慕大	Bermuda	BM;BMU	060
+North America	伯利兹	Belize	BZ;BLZ	084
+North America	英属维尔京群岛	British Virgin Islands	VG;VGB	092
+North America	加拿大	Canada	CA;CAN	124
+North America	开曼群岛	Cayman Islands	KY;CYM	136
+North America	哥斯达黎加	Costa Rica	CR;CRI	188
+North America	古巴	Cuba	CU;CUB	192
+North America	多米尼克	Dominica	DM;DMA	212
+North America	多米尼加	Dominican Republic	DO;DOM	214
+North America	萨尔瓦多	El Salvador	SV;SLV	222
+North America	格陵兰	Greenland	GL;GRL	304
+North America	格林纳达	Grenada	GD;GRD	308
+North America	瓜德罗普	Guadeloupe	GP;GLP	312
+North America	危地马拉	Guatemala	GT;GTM	320
+North America	海地	Haiti	HT;HTI	332
+North America	洪都拉斯	Honduras	HN;HND	340
+North America	牙买加	Jamaica	JM;JAM	388
+North America	马提尼克	Martinique	MQ;MTQ	474
+North America	墨西哥	Mexico	MX;MEX	484
+North America	蒙特塞拉特	Montserrat	MS;MSR	500
+North America	库拉索	Curaçao	CW;CUW	531
+North America	阿鲁巴	Aruba	AW;ABW	533
+North America	圣马丁（荷属）	Sint Maarten (Dutch part)	SX;SXM	534
+North America	博纳尔，圣俄斯塔休斯和萨巴	Bonaire, Sint Eustatius and Saba	BQ;BES	535
+North America	尼加拉瓜	Nicaragua	NI;NIC	558
+North America	巴拿马	Panama	PA;PAN	591
+North America	波多黎各	Puerto Rico	PR;PRI	630
+North America	圣巴泰勒米	Saint Barthélemy	BL;BLM	652
+North America	圣基茨和尼维斯	Saint Kitts and Nevis	KN;KNA	659
+North America	安圭拉	Anguilla	AI;AIA	660
+North America	圣卢西亚	Saint Lucia	LC;LCA	662
+North America	圣马丁（法属）	Saint Martin (French Part)	MF;MAF	663
+North America	圣皮埃尔和密克隆	Saint Pierre and Miquelon	PM;SPM	666
+North America	圣文森特和格林纳丁斯	Saint Vincent and the Grenadines	VC;VCT	670
+North America	特立尼达和多巴哥	Trinidad and Tobago	TT;TTO	780
+North America	特克斯和凯科斯群岛	Turks and Caicos Islands	TC;TCA	796
+North America	美利坚合众国	United States of America	US;USA	840
+North America	美属维尔京群岛	United States Virgin Islands	VI;VIR	850
+Oceania	美属萨摩亚	American Samoa	AS;ASM	016
+Oceania	澳大利亚	Australia	AU;AUS	036
+Oceania	所罗门群岛	Solomon Islands	SB;SLB	090
+Oceania	圣诞岛	Christmas Island	CX;CXR	162
+Oceania	科科斯（基林）群岛	Cocos (Keeling) Islands	CC;CCK	166
+Oceania	库克群岛	Cook Islands	CK;COK	184
+Oceania	斐济	Fiji	FJ;FJI	242
+Oceania	法属波利尼西亚	French Polynesia	PF;PYF	258
+Oceania	基里巴斯	Kiribati	KI;KIR	296
+Oceania	关岛	Guam	GU;GUM	316
+Oceania	赫德岛和麦克唐纳岛	Heard Island and McDonald Islands	HM;HMD	334
+Oceania	瑙鲁	Naoero	NR;NRU	520
+Oceania	新喀里多尼亚	New Caledonia	NC;NCL	540
+Oceania	瓦努阿图	Vanuatu	VU;VUT	548
+Oceania	新西兰	New Zealand	NZ;NZL	554
+Oceania	纽埃	Niue	NU;NIU	570
+Oceania	诺福克岛	Norfolk Island	NF;NFK	574
+Oceania	北马里亚纳群岛	Northern Mariana Islands	MP;MNP	580
+Oceania	美国本土外小岛屿	United States Minor Outlying Islands	UM;UMI	581
+Oceania	密克罗尼西亚联邦	Micronesia (Federated States of)	FM;FSM	583
+Oceania	马绍尔群岛	Marshall Islands	MH;MHL	584
+Oceania	帕劳	Palau	PW;PLW	585
+Oceania	巴布亚新几内亚	Papua New Guinea	PG;PNG	598
+Oceania	皮特凯恩	Pitcairn	PN;PCN	612
+Oceania	托克劳	Tokelau	TK;TKL	772
+Oceania	汤加	Tonga	TO;TON	776
+Oceania	图瓦卢	Tuvalu	TV;TUV	798
+Oceania	瓦利斯群岛和富图纳群岛	Wallis and Futuna Islands	WF;WLF	876
+Oceania	萨摩亚	Samoa	WS;WSM	882
+South America	阿根廷	Argentina	AR;ARG	032
+South America	多民族玻利维亚国	Bolivia (Plurinational State of)	BO;BOL	068
+South America	布维岛	Bouvet Island	BV;BVT	074
+South America	巴西	Brazil	BR;BRA	076
+South America	智利	Chile	CL;CHL	152
+South America	哥伦比亚	Colombia	CO;COL	170
+South America	厄瓜多尔	Ecuador	EC;ECU	218
+South America	福克兰群岛（马尔维纳斯）	Falkland Islands (Malvinas)	FK;FLK	238
+South America	南乔治亚岛和南桑德韦奇岛	South Georgia and the South Sandwich Islands	GS;SGS	239
+South America	法属圭亚那	French Guiana	GF;GUF	254
+South America	圭亚那	Guyana	GY;GUY	328
+South America	巴拉圭	Paraguay	PY;PRY	600
+South America	秘鲁	Peru	PE;PER	604
+South America	苏里南	Suriname	SR;SUR	740
+South America	乌拉圭	Uruguay	UY;URY	858
+South America	委内瑞拉玻利瓦尔共和国	Venezuela (Bolivarian Republic of)	VE;VEN	862

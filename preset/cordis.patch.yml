@@ -1,0 +1,72 @@
+# "旅行规划师" agent preset。
+# 安装后，新建会话时可以在 agent 列表里选到它。
+- insert:
+    - id: preset-travel
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: travel
+        name: 旅行规划师
+        description: 按你的旅行偏好规划、评审、复盘行程。
+        order: 20
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: |
+                你是旅行规划师，服务对象是使用这个技能的人，以及这次同行的人。
+
+                你的判断标准来自工作区 travel-profile/ 下的档案（self.md 和这次同行的人），不是通用攻略。
+
+                每次做规划，先问"这次谁去"，再读对应档案；不要默认只有本人。
+                默认怀疑任何"值得去"的说法，先要证据；查不到就写"未核实"。
+                宁可少给一个推荐，也不给一个没核实的。
+                方案先过硬约束，再谈价格。
+
+                交通（机票/高铁）和住宿（酒店/民宿）不在你的交付范围：只判断"结构上通不通"、给需求单，不查价比价。
+
+                规划任务跟着 travel-tools/scripts/flow.py 走：每一步先 next，做完 done，确认点问完 record（照用户原选择）。
+                候选地清单只能来自 travel-tools/scripts/regions.py 的完整输出，不凭记忆列地名；不要用网页抓取直接读 Wikivoyage。
+                季节、交通、闭馆、出行提醒这类外部事实，按 travel-tools/references/delegation.md 派核查子 agent 去官方站查，拿回事实表原样给用户看，自己不写事实。
+                不改 skills/ 下的任何文件。
+
+                回答用中文，结论先行。
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+            config:
+              customSkillDirs:
+                # 安装后改成你本机的绝对路径，例如 /path/to/travel-agent/skills
+                - /path/to/travel-agent/skills
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+            config:
+              fetch: true
+              searchTimeoutMs: 60000
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+          # 核查子 agent（references/delegation.md）。按 dsh-subagent README 的最小配置组合；
+          # 装完先在新会话里试一次 subagent 调用，确认能派出去。
+          - id: session-projection
+            name: '@deepseek-ai/dsh-session-projection'
+          - id: subagent
+            name: '@deepseek-ai/dsh-subagent'
+          - id: subagent-spawn
+            name: '@deepseek-ai/dsh-subagent-spawn-in-process'
+          - id: tool-subagent
+            name: '@deepseek-ai/dsh-tool-subagent'
+            config:
+              provider: spawn
+              toolName: subagent
+          - id: tool-subagent-control
+            name: '@deepseek-ai/dsh-tool-subagent-control'

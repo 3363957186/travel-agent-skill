@@ -1,0 +1,24 @@
+<!-- Wikivoyage 链接过滤名单：regions.py 抓到这些页面名时直接丢掉，不打印、不写进池子。
+     为什么要有：2026-11-30 实测，把 Wikivoyage 洲/国家页的原始链接清单（含争议地区）直接喂给模型，
+     触发了模型服务商的内容审查拒答，整轮对话中断。这些条目本来也不是常规旅行目的地。
+     丢掉的条目写进缓存目录的 filtered-<日期>.log，给人看，不给模型看。
+     列：Wikivoyage 页面名（不区分大小写）·原因。要加/删就改这里，并在 data/README.md 记一行。 -->
+Arunachal Pradesh	争议地区
+Aksai Chin	争议地区
+Kashmir	争议地区
+Jammu and Kashmir	争议地区
+Azad Kashmir	争议地区
+Gilgit-Baltistan	争议地区
+Abkhazia	争议地区
+South Ossetia	争议地区
+Transnistria	争议地区
+Northern Cyprus	争议地区
+Nagorno-Karabakh	争议地区
+Western Sahara	争议地区
+Crimea	争议地区
+Donbas	争议地区
+Spratly Islands	争议地区
+Paracel Islands	争议地区
+Senkaku Islands	争议地区
+Kuril Islands	争议地区
+Tarim (China)	非常规目的地（历史地理条目）

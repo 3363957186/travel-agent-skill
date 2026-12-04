@@ -1,0 +1,92 @@
+<!-- fetch.py 的域名规则。列：规则·类型·说明
+     规则写法：以 . 开头 = 后缀匹配（.gov.cn 匹配 cs.mfa.gov.cn）；否则 = 这个域名及其子域名。
+     类型：allow = 官方，可以当事实来源；guide = 攻略类，只能经 fetch.py ref 记预算估算；block = 一律拒绝（代理、存档、百科、社区、OTA）。
+     名单外的域名默认拒绝；景区/博物馆/运营方官网这类无法穷举的，用 fetch.py --official "<机构名>" 声明，
+     会在事实库里标 declared=true，审计时人工过目。
+     改动在 data/README.md 记一行。 -->
+.gov	allow	各国政府
+.gov.cn	allow	中国政府（含领事服务网 cs.mfa.gov.cn、驻外使馆 *.china-embassy.gov.cn）
+.gov.hk	allow	香港特区政府（含天文台）
+.gov.mo	allow	澳门特区政府
+.go.jp	allow	日本政府（含 JNTO、気象庁）
+.lg.jp	allow	日本地方政府
+.go.kr	allow	韩国政府（含气象厅）
+.or.kr	allow	韩国公共机构（含 visitkorea.or.kr）
+.go.th	allow	泰国政府（含 TMD、国家公园 DNP、TAT）
+.go.id	allow	印尼政府（含 BMKG、移民局）
+.gov.vn	allow	越南政府
+.chinhphu.vn	allow	越南政府门户
+.gov.my	allow	马来西亚政府（含气象局、移民局）
+.gov.sg	allow	新加坡政府
+.gov.lk	allow	斯里兰卡政府
+.gov.mv	allow	马尔代夫政府
+.gov.ph	allow	菲律宾政府
+.gov.in	allow	印度政府
+.gov.au	allow	澳大利亚政府（含 BOM）
+.govt.nz	allow	新西兰政府（含 DOC、移民局）
+.gc.ca	allow	加拿大政府
+.gouv.fr	allow	法国政府
+.gob.mx	allow	墨西哥政府
+.gob.es	allow	西班牙政府
+.gov.uk	allow	英国政府
+.admin.ch	allow	瑞士政府
+.europa.eu	allow	欧盟机构
+.int	allow	国际组织（WMO、联合国等）
+wmo.int	allow	世界气象组织（含 worldweather.wmo.int）
+unesco.org	allow	联合国教科文组织
+un.org	allow	联合国
+12306.cn	allow	中国铁路
+niwa.co.nz	allow	新西兰国家水文大气研究所
+tourismthailand.org	allow	泰国国家旅游局
+amazingthailand.org.cn	allow	泰国国家旅游局中文站
+tatnews.org	allow	泰国国家旅游局新闻站
+vietnam.travel	allow	越南国家旅游局
+srilanka.travel	allow	斯里兰卡旅游局
+visitmaldives.com	allow	马尔代夫旅游局
+newzealand.com	allow	新西兰旅游局
+japan.travel	allow	日本国家旅游局
+okinawastory.jp	allow	冲绳观光会议局
+visitkorea.or.kr	allow	韩国旅游发展局
+malaysia.travel	allow	马来西亚旅游局
+visitsingapore.com	allow	新加坡旅游局
+australia.com	allow	澳大利亚旅游局
+egypt.travel	allow	埃及旅游局
+zjsairport.com	allow	浙江省机场集团
+hzairport.com	allow	杭州萧山机场
+szairport.com	allow	深圳宝安机场
+qdairport.com	allow	青岛胶东机场
+cdairport.com	allow	成都双流机场
+shanghaiairport.com	allow	上海机场集团
+naha-airport.co.jp	allow	那霸机场
+narita-airport.jp	allow	成田机场
+airport.kr	allow	仁川机场
+airport.lk	allow	斯里兰卡机场
+maldivesairport.com	allow	马累机场
+changiairport.com	allow	樟宜机场
+ceair.com	allow	东方航空
+airchina.com.cn	allow	中国国航
+csair.com	allow	南方航空
+r.jina.ai	block	抓取代理
+jina.ai	block	抓取代理
+archive.org	block	存档站（内容可能过期，也绕过站点访问限制）
+archive.ph	block	存档站
+archive.today	block	存档站
+archive.is	block	存档站
+translate.goog	block	谷歌翻译代理
+webcache.googleusercontent.com	block	谷歌缓存
+wikipedia.org	block	百科（禁用当事实）
+wikivoyage.org	block	只经 regions.py 列地名，不当事实
+wikiwand.com	block	维基镜像
+baike.baidu.com	block	百科
+zhihu.com	block	社区
+xiaohongshu.com	block	社区
+mafengwo.cn	block	社区
+qyer.com	block	社区
+tripadvisor.com	block	社区
+ctrip.com	block	OTA
+trip.com	block	OTA
+booking.com	block	OTA
+agoda.com	block	OTA
+klook.com	block	OTA
+fliggy.com	block	OTA
+lonelyplanet.com	guide	Lonely Planet（攻略类：fetch.py ref 预算估算；推荐名单只走 lp.py；都不是事实）

@@ -1,0 +1,89 @@
+<!-- 内置日本目的地词表 v1（2026-11-30）。列：地区·中文名·英文名·类型·别名·备注
+     类型：地区 / 市 / 片区
+     组成：8 个地方区分 + 都道府县主要城市 + 编辑精选的非城市型目的地（直岛、屋久岛、白川乡、知床等）。
+     ⚠️ 候选词表，不是权威名录；某地怎么去、开不开，按 references/sources.md 查官方。
+     用途：L2 日本"地方 → 城市/片区"的求全底座。 -->
+北海道	北海道	Hokkaido	地区	Hokkaido	
+北海道	札幌	Sapporo	市		雪祭
+北海道	函馆	Hakodate	市		夜景
+北海道	小樽	Otaru	市		运河
+北海道	旭川	Asahikawa	市		旭山动物园
+北海道	富良野	Furano	市		花田
+北海道	美瑛	Biei	片区		丘陵
+北海道	知床	Shiretoko	片区	Shiretoko Peninsula;斜里	世遗;流冰
+北海道	钏路	Kushiro	市		湿原
+北海道	登别	Noboribetsu	市		温泉
+北海道	洞爷湖	Toyako	片区	Lake Toya	湖景
+东北	东北	Tohoku	地区		
+东北	仙台	Sendai	市		牛舌
+东北	青森	Aomori	市		睡魔祭
+东北	秋田	Akita	市		温泉
+东北	盛冈	Morioka	市		岩手
+东北	山形	Yamagata	市	藏王;Zao	树冰
+东北	会津若松	Aizu-Wakamatsu	市		古城
+东北	松岛	Matsushima	片区		海景
+关东	关东	Kanto	地区		
+关东	东京	Tokyo	市		首都
+关东	横滨	Yokohama	市		港湾
+关东	镰仓	Kamakura	市		古寺
+关东	川越	Kawagoe	市		小江户
+关东	箱根	Hakone	片区		温泉
+关东	日光	Nikko	市		世遗
+关东	轻井泽	Karuizawa	片区		避暑
+关东	河口湖	Lake Kawaguchi	片区	富士山;Mount Fuji	富士山机位
+中部	中部	Chubu	地区		
+中部	名古屋	Nagoya	市		城
+中部	金泽	Kanazawa	市		兼六园
+中部	白川乡	Shirakawa-go	片区		合掌造;世遗
+中部	高山	Takayama	市		老街
+中部	松本	Matsumoto	市		城
+中部	立山黑部	Tateyama Kurobe	片区		雪墙
+中部	上高地	Kamikochi	片区		山谷
+中部	伊豆	Izu	片区	Izu Peninsula	温泉
+近畿	近畿	Kinki	地区	关西;Kansai	
+近畿	京都	Kyoto	市		古都
+近畿	大阪	Osaka	市		城市
+近畿	奈良	Nara	市		古都
+近畿	神户	Kobe	市		港湾
+近畿	姬路	Himeji	市		城
+近畿	和歌山	Wakayama	市		高野山
+近畿	高野山	Koyasan	片区		真言宗
+近畿	白滨	Shirahama	片区		温泉
+近畿	伊势	Ise	市		神宫
+中国	中国	Chugoku	地区		
+中国	广岛	Hiroshima	市		原爆
+中国	宫岛	Miyajima	片区	严岛	海上鸟居;世遗
+中国	冈山	Okayama	市		后乐园
+中国	仓敷	Kurashiki	市		白壁
+中国	松江	Matsue	市		宍道湖
+中国	鸟取	Tottori	市		沙丘
+中国	山口	Yamaguchi	市		琉璃光寺
+中国	萩	Hagi	市		城下町
+四国	四国	Shikoku	地区		
+四国	高松	Takamatsu	市		栗林公园
+四国	松山	Matsuyama	市		道后温泉
+四国	德岛	Tokushima	市		阿波舞
+四国	高知	Kochi	市		市场
+四国	直岛	Naoshima	片区		艺术;渡轮
+四国	丰岛	Teshima	片区		美术馆
+四国	犬岛	Inujima	片区		精炼所
+四国	大步危	Oboke	片区		峡谷
+九州	九州	Kyushu	地区		
+九州	福冈	Fukuoka	市		美食
+九州	由布院	Yufuin	片区		温泉
+九州	别府	Beppu	市		温泉
+九州	熊本	Kumamoto	市		城;阿苏
+九州	长崎	Nagasaki	市		港口
+九州	鹿儿岛	Kagoshima	市		樱岛
+九州	屋久岛	Yakushima	片区		世遗;原始林
+九州	宫崎	Miyazaki	市		海岸
+冲绳	冲绳	Okinawa	地区	Okinawa Prefecture	
+冲绳	那霸	Naha	市		首府
+冲绳	冲绳本岛	Okinawa Island	片区	冲绳	琉球
+冲绳	石垣岛	Ishigaki	片区		八重山
+冲绳	宫古岛	Miyako	片区		海滨
+冲绳	庆良间	Kerama	片区	庆良间群岛	观鲸;浮潜
+冲绳	西表岛	Iriomote	片区		红树林
+冲绳	竹富岛	Taketomi	片区		村落
+冲绳	名护	Nago	市		红树林
+冲绳	古宇利岛	Kouri	片区		跨海大桥
