@@ -3,5 +3,5 @@ __pycache__/
 .DS_Store
 node_modules/
 *.tgz
-travel-profile/
+/travel-profile/
 trips/

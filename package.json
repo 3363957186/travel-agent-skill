@@ -1,6 +1,6 @@
 {
   "name": "travel-agent-skill",
-  "version": "0.9.3",
+  "version": "0.9.4",
   "private": false,
   "description": "中文旅行规划技能包：where-to-go（去哪玩）、trip-guide（出攻略）、trip-review（评审）、trip-retro（复盘）、travel-profile（档案）+ 共用的 travel-tools（抓官方页面与共用事实库、海选池、LP 名单、直飞清单、硬条件过滤、按坐标分组、flow.py 步骤提醒、factcheck 交付对账）",
   "files": [
